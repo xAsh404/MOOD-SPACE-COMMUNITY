@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE diario SYSTEM "diario.dtd">
+<diario>
+  <voce id="v1" username="Ash">
+    <mood>calm</mood>
+    <commento>Mattinata tranquilla in biblioteca, riesco a concentrarmi bene</commento>
+    <data>2026-08-03 09:40:12</data>
+  </voce>
+  <voce id="v2" username="Ash">
+    <mood>happy</mood>
+    <commento>Ho finito il compito di web, che soddisfazione</commento>
+    <data>2026-08-04 17:15:48</data>
+  </voce>
+  <voce id="v3" username="Ash">
+    <mood>anxiety</mood>
+    <commento>Troppe cose da fare questa settimana e poco tempo</commento>
+    <data>2026-08-05 22:30:05</data>
+  </voce>
+  <voce id="v4" username="Luca">
+    <mood>happy</mood>
+    <commento>Serata con gli amici dopo una settimana pesante</commento>
+    <data>2026-08-06 23:10:44</data>
+  </voce>
+  <voce id="v5" username="Luca">
+    <mood>sad</mood>
+    <commento>Mi manca casa, oggi la città mi sembra grande</commento>
+    <data>2026-08-07 18:25:31</data>
+  </voce>
+  <voce id="v6" username="Giulia">
+    <mood>love</mood>
+    <commento>Messaggio inaspettato da una persona speciale, giornata migliore</commento>
+    <data>2026-08-08 14:02:19</data>
+  </voce>
+  <voce id="v7" username="Test">
+    <mood>sad</mood>
+    <commento>Non so bene perché ma oggi ero giù, forse solo una di quelle giornate</commento>
+    <data>2026-08-09 11:22:36</data>
+  </voce>
+  <voce id="v8" username="Test">
+    <mood>anxiety</mood>
+    <commento>Esame vicino e la testa che corre mille pensieri al minuto, tipico</commento>
+    <data>2026-08-09 11:22:56</data>
+  </voce>
+  <voce id="v9" username="Test">
+    <mood>happy</mood>
+    <commento>Giornata di sole e una lunga passeggiata</commento>
+    <data>2026-08-10 16:05:27</data>
+  </voce>
+  <voce id="v10" username="Ash">
+    <mood>love</mood>
+    <commento>Chiamata lunga con la famiglia, mi ha fatto sentire a casa</commento>
+    <data>2026-08-11 20:48:09</data>
+  </voce>
+  <voce id="v11" username="Marco">
+    <mood>fear</mood>
+    <commento>Domani ho il colloquio e non riesco a smettere di pensarci</commento>
+    <data>2026-08-12 21:37:52</data>
+  </voce>
+  <voce id="v12" username="Ash">
+    <mood>calm</mood>
+    <commento>Un tè e un po' di musica prima di dormire</commento>
+    <data>2026-08-13 23:15:40</data>
+  </voce>
+</diario>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bacheca SYSTEM "bacheca.dtd">
+<bacheca>
+  <post id="p1" username="Test" stato="normale">
+    <mood>anxiety</mood>
+    <testo>Esame tra pochi giorni e non riesco a staccare la testa. Qualcuno ha un trucco per calmarsi prima di studiare?</testo>
+    <data>2026-09-02 21:14:05</data>
+    <giudizio username="Ash" aiuto="4" supporto="si"/>
+    <giudizio username="Admin" aiuto="5" supporto="no"/>
+    <commento id="c1" username="Ash" stato="normale">
+      <testo>Respirazione lenta e una pausa di dieci minuti ogni ora: a me aiuta.</testo>
+      <data>2026-09-02 21:30:40</data>
+    </commento>
+  </post>
+  <post id="p2" username="Ash" stato="segnalato">
+    <mood>angry</mood>
+    <testo>Oggi sono davvero arrabbiato con tutti.</testo>
+    <data>2026-09-03 09:05:12</data>
+    <giudizio username="Test" supporto="si"/>
+  </post>
+  <post id="p3" username="Ash" stato="normale">
+    <mood>calm</mood>
+    <testo>Da quando faccio una camminata di mezz'ora dopo pranzo riesco a studiare con più calma. Consiglio a tutti di provare.</testo>
+    <data>2026-09-04 14:20:11</data>
+    <giudizio username="Admin" aiuto="5" supporto="no"/>
+    <giudizio username="Test" aiuto="4" supporto="no"/>
+    <giudizio username="Luca" aiuto="4" supporto="si"/>
+    <giudizio username="Giulia" aiuto="5" supporto="si"/>
+    <giudizio username="Marco" supporto="si"/>
+    <commento id="c2" username="Luca" stato="normale">
+      <testo>Provato oggi, funziona davvero. Grazie per l'idea!</testo>
+      <data>2026-09-04 18:02:33</data>
+    </commento>
+  </post>
+  <post id="p4" username="Luca" stato="normale">
+    <mood>sad</mood>
+    <testo>Quando salto una giornata di studio mi sento in colpa tutto il giorno. Come fate a staccare senza sensi di colpa?</testo>
+    <data>2026-09-05 20:41:09</data>
+    <giudizio username="Ash" aiuto="5" supporto="si"/>
+    <giudizio username="Admin" aiuto="4" supporto="no"/>
+    <commento id="c3" username="Giulia" stato="normale">
+      <testo>Io mi do un orario preciso per finire e poi basta: quello che non ho fatto lo faccio domani.</testo>
+      <data>2026-09-05 21:03:50</data>
+    </commento>
+    <commento id="c4" username="Test" stato="segnalato">
+      <testo>Basta lamentarsi, studia e smettila.</testo>
+      <data>2026-09-05 21:15:02</data>
+    </commento>
+  </post>
+  <post id="p5" username="Giulia" stato="normale">
+    <mood>happy</mood>
+    <testo>Ho passato l'esame di Analisi con un bel voto! Dopo settimane di ansia mi sento leggera.</testo>
+    <data>2026-09-06 12:30:45</data>
+    <giudizio username="Test" aiuto="3" supporto="no"/>
+    <giudizio username="Luca" supporto="si"/>
+    <giudizio username="Ash" aiuto="4" supporto="no"/>
+  </post>
+  <post id="p6" username="Marco" stato="normale">
+    <mood>fear</mood>
+    <testo>Ho paura di non riuscire a finire la tesina in tempo. Come vi organizzate con le scadenze?</testo>
+    <data>2026-09-07 08:55:19</data>
+    <giudizio username="Ash" aiuto="5" supporto="si"/>
+    <giudizio username="Giulia" aiuto="4" supporto="no"/>
+    <commento id="c5" username="Admin" stato="normale">
+      <testo>Dividi il lavoro in piccoli passi settimanali e fissa una scadenza interna ogni venerdì.</testo>
+      <data>2026-09-07 10:12:28</data>
+    </commento>
+    <commento id="c6" username="Luca" stato="normale">
+      <testo>Io scrivo ogni sera tre cose da fare il giorno dopo, mi aiuta a non perdere il filo.</testo>
+      <data>2026-09-07 11:40:03</data>
+    </commento>
+  </post>
+  <post id="p7" username="Test" stato="normale">
+    <mood>love</mood>
+    <testo>Oggi ho passato il pomeriggio con la famiglia e mi sono sentito grato per le persone che ho vicino.</testo>
+    <data>2026-09-08 19:10:37</data>
+    <giudizio username="Giulia" supporto="si"/>
+  </post>
+</bacheca>

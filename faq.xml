@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE faqs SYSTEM "faq.dtd">
+<faqs>
+  <faq id="f1" categoria="uso del sito">
+    <domanda>Come faccio a pubblicare un mood in bacheca?</domanda>
+    <risposta>Dalla pagina Bacheca scegli “Nuovo post”, seleziona il mood e scrivi il testo.</risposta>
+  </faq>
+  <faq id="f2" categoria="gestione dei mood" origine="p1">
+    <domanda>Qualcuno ha un trucco per calmarsi prima di studiare?</domanda>
+    <risposta>Respirazione lenta e una pausa di dieci minuti ogni ora: a me aiuta.</risposta>
+  </faq>
+  <faq id="f3" categoria="uso del sito">
+    <domanda>Come scrivo un nuovo mood nel mio diario?</domanda>
+    <risposta>Scegli “Nuovo mood” dal menu, seleziona il mood e scrivi un breve commento.</risposta>
+  </faq>
+  <faq id="f4" categoria="gestione dei mood">
+    <domanda>Posso eliminare una voce del mio diario?</domanda>
+    <risposta>Sì, dallo Storico premi “Elimina” accanto alla voce e conferma. La voce sparisce definitivamente.</risposta>
+  </faq>
+  <faq id="f5" categoria="privacy e community">
+    <domanda>Chi può vedere le voci del mio diario?</domanda>
+    <risposta>Solo tu. In bacheca finisce soltanto ciò che decidi di pubblicare.</risposta>
+  </faq>
+  <faq id="f6" categoria="privacy e community">
+    <domanda>Come funziona la reputazione?</domanda>
+    <risposta>È una media pesata dei giudizi ricevuti sui tuoi post, da 1 a 5, e si aggiorna ogni volta che apri il profilo.</risposta>
+  </faq>
+  <faq id="f7" categoria="privacy e community">
+    <domanda>Cosa succede se segnalo un contenuto?</domanda>
+    <risposta>Il contenuto non viene più mostrato agli altri utenti finché l'amministratore decide se rimuoverlo o ripristinarlo.</risposta>
+  </faq>
+</faqs>
